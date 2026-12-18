@@ -1,0 +1,337 @@
+<amb_map_95_lost_city_hw23_lava_zone_2.prefab>
+<version>3</version>
+<GameObjects>
+<GameObject>
+<name>amb_map_95_lost_city_hw23_lava_zone_2</name>
+<UUID>bef9d82e-db3b-41e8-a4d8-c53e4aa8f5e2</UUID>
+<flags>0</flags>
+</GameObject>
+</GameObjects>
+<components>
+<ComponentPool>
+<type>Transform</type>
+<version>1</version>
+<component>
+<objectIndex>0</objectIndex>
+<flags>35</flags>
+<config>
+<property>
+<name>Position</name>
+<value>0 0 0</value>
+</property>
+<property>
+<name>Scale</name>
+<value>1 1 1</value>
+</property>
+<property>
+<name>Rotation</name>
+<value>-0 0 0</value>
+</property>
+</config>
+</component>
+</ComponentPool>
+<ComponentPool>
+<type>PrismArea</type>
+<version>1</version>
+<component>
+<objectIndex>0</objectIndex>
+<flags>35</flags>
+<config>
+<property>
+<name>Curvature</name>
+<value>0</value>
+</property>
+<property>
+<name>Tesselation Step</name>
+<value>100</value>
+</property>
+<property>
+<name>Height</name>
+<value>20</value>
+</property>
+<property>
+<name>Points</name>
+<collection>
+<item>
+<value>305.633 -94.6786</value>
+</item>
+<item>
+<value>279.259 -22.2322</value>
+</item>
+<item>
+<value>155.257 -63.6679</value>
+</item>
+<item>
+<value>130.319 -97.318</value>
+</item>
+<item>
+<value>106.68 -177.805</value>
+</item>
+<item>
+<value>79.1696 -206.704</value>
+</item>
+<item>
+<value>55.8252 -196.91</value>
+</item>
+<item>
+<value>-21.8648 -131.968</value>
+</item>
+<item>
+<value>-8.8938 -96.2432</value>
+</item>
+<item>
+<value>-13.7467 -72.837</value>
+</item>
+<item>
+<value>-18.1748 -45.7684</value>
+</item>
+<item>
+<value>-33.0035 -23.3464</value>
+</item>
+<item>
+<value>-57.7362 -0.873474</value>
+</item>
+<item>
+<value>-186.9 173.921</value>
+</item>
+<item>
+<value>-236.778 181.788</value>
+</item>
+<item>
+<value>-285.491 170.244</value>
+</item>
+<item>
+<value>-354.188 145.61</value>
+</item>
+<item>
+<value>-389.556 127.25</value>
+</item>
+<item>
+<value>-404.662 23.5457</value>
+</item>
+<item>
+<value>-436.294 -79.5394</value>
+</item>
+<item>
+<value>-457.149 -118.855</value>
+</item>
+<item>
+<value>-514.826 -162.591</value>
+</item>
+<item>
+<value>-559.836 -184.062</value>
+</item>
+<item>
+<value>-590.881 -181.977</value>
+</item>
+<item>
+<value>-641.572 -141.614</value>
+</item>
+<item>
+<value>-700.03 -86.0146</value>
+</item>
+<item>
+<value>-782.037 -120.921</value>
+</item>
+<item>
+<value>-863.719 -109.509</value>
+</item>
+<item>
+<value>-896.04 -97.5906</value>
+</item>
+<item>
+<value>-939.419 -124.487</value>
+</item>
+<item>
+<value>-989.242 -126.388</value>
+</item>
+<item>
+<value>-1022.77 -97.4537</value>
+</item>
+<item>
+<value>-1085.68 -60.7261</value>
+</item>
+<item>
+<value>-1142.08 -3.96619</value>
+</item>
+<item>
+<value>-1204.89 67.0795</value>
+</item>
+<item>
+<value>-1215.63 110.682</value>
+</item>
+<item>
+<value>-1252.64 154.913</value>
+</item>
+<item>
+<value>-1255.09 254.329</value>
+</item>
+<item>
+<value>-1299.31 96.4682</value>
+</item>
+<item>
+<value>-1276.39 58.9108</value>
+</item>
+<item>
+<value>-1245.98 4.27359</value>
+</item>
+<item>
+<value>-1167.65 -92.3963</value>
+</item>
+<item>
+<value>-1141.21 -100.645</value>
+</item>
+<item>
+<value>-1076.84 -102.847</value>
+</item>
+<item>
+<value>-1023.51 -139.999</value>
+</item>
+<item>
+<value>-991.788 -175.887</value>
+</item>
+<item>
+<value>-960.729 -191.93</value>
+</item>
+<item>
+<value>-908.92 -179.016</value>
+</item>
+<item>
+<value>-883.962 -182.771</value>
+</item>
+<item>
+<value>-860.343 -188.208</value>
+</item>
+<item>
+<value>-789.558 -201.1</value>
+</item>
+<item>
+<value>-738.829 -217.015</value>
+</item>
+<item>
+<value>-702.963 -234.272</value>
+</item>
+<item>
+<value>-629.586 -286.377</value>
+</item>
+<item>
+<value>-552.902 -279.438</value>
+</item>
+<item>
+<value>-487.073 -245.248</value>
+</item>
+<item>
+<value>-450.839 -189.214</value>
+</item>
+<item>
+<value>-397.171 -151.539</value>
+</item>
+<item>
+<value>-375.092 -160.651</value>
+</item>
+<item>
+<value>-318.69 -105.565</value>
+</item>
+<item>
+<value>-329.707 -78.5956</value>
+</item>
+<item>
+<value>-340.771 -43.2153</value>
+</item>
+<item>
+<value>-342.712 -9.63226</value>
+</item>
+<item>
+<value>-335.684 14.8593</value>
+</item>
+<item>
+<value>-320.656 77.3861</value>
+</item>
+<item>
+<value>-222.367 124.13</value>
+</item>
+<item>
+<value>-95.3976 -33.2825</value>
+</item>
+<item>
+<value>-167.973 -144.909</value>
+</item>
+<item>
+<value>-233.687 -177.97</value>
+</item>
+<item>
+<value>-223.17 -206.29</value>
+</item>
+<item>
+<value>-149.106 -220.544</value>
+</item>
+<item>
+<value>-69.3238 -252.049</value>
+</item>
+<item>
+<value>19.0429 -280.782</value>
+</item>
+<item>
+<value>94.8844 -267.724</value>
+</item>
+<item>
+<value>133.803 -192.622</value>
+</item>
+<item>
+<value>187.612 -121.874</value>
+</item>
+<item>
+<value>229.627 -95.7203</value>
+</item>
+</collection>
+</property>
+<property>
+<name>Douglas-Peucker Epsilon</name>
+<value>0.2</value>
+</property>
+</config>
+</component>
+</ComponentPool>
+<ComponentPool>
+<type>SoundZone</type>
+<version>1</version>
+<component>
+<objectIndex>0</objectIndex>
+<flags>3</flags>
+<config>
+<property>
+<name>Zone Enter Event</name>
+<value>
+</value>
+</property>
+<property>
+<name>Zone Exit Event</name>
+<value>
+</value>
+</property>
+<property>
+<name>Emitter Event</name>
+<value>ev_hw_mirny13_gameplay_amb_lava_zone</value>
+</property>
+<property>
+<name>Reverb</name>
+<value>
+</value>
+</property>
+<property>
+<name>Reverb Level</name>
+<value>1</value>
+</property>
+<property>
+<name>Volume Deviation</name>
+<value>0</value>
+</property>
+<property>
+<name>Color</name>
+<value>0 0 1 0.5</value>
+</property>
+</config>
+</component>
+</ComponentPool>
+</components>
+</amb_map_95_lost_city_hw23_lava_zone_2.prefab>

@@ -1,0 +1,121 @@
+<amb_map_95_lost_city_hw23_lava_zone.prefab>
+<version>3</version>
+<GameObjects>
+<GameObject>
+<name>amb_map_95_lost_city_hw23_lava_zone</name>
+<UUID>75c3cb24-bbe8-4479-aac7-5c253a7b358e</UUID>
+<flags>0</flags>
+</GameObject>
+</GameObjects>
+<components>
+<ComponentPool>
+<type>Transform</type>
+<version>1</version>
+<component>
+<objectIndex>0</objectIndex>
+<flags>35</flags>
+<config>
+<property>
+<name>Position</name>
+<value>0 0 0</value>
+</property>
+<property>
+<name>Scale</name>
+<value>1 1 1</value>
+</property>
+<property>
+<name>Rotation</name>
+<value>-0 0 0</value>
+</property>
+</config>
+</component>
+</ComponentPool>
+<ComponentPool>
+<type>PrismArea</type>
+<version>1</version>
+<component>
+<objectIndex>0</objectIndex>
+<flags>35</flags>
+<config>
+<property>
+<name>Curvature</name>
+<value>0</value>
+</property>
+<property>
+<name>Tesselation Step</name>
+<value>100</value>
+</property>
+<property>
+<name>Height</name>
+<value>30</value>
+</property>
+<property>
+<name>Points</name>
+<collection>
+<item>
+<value>-701.356 -60.1818</value>
+</item>
+<item>
+<value>-746.565 17.8243</value>
+</item>
+<item>
+<value>-2.39117 -21.8271</value>
+</item>
+<item>
+<value>-31.7954 -60.1304</value>
+</item>
+<item>
+<value>-333.132 -59.4807</value>
+</item>
+</collection>
+</property>
+<property>
+<name>Douglas-Peucker Epsilon</name>
+<value>0.2</value>
+</property>
+</config>
+</component>
+</ComponentPool>
+<ComponentPool>
+<type>SoundZone</type>
+<version>1</version>
+<component>
+<objectIndex>0</objectIndex>
+<flags>3</flags>
+<config>
+<property>
+<name>Zone Enter Event</name>
+<value>
+</value>
+</property>
+<property>
+<name>Zone Exit Event</name>
+<value>
+</value>
+</property>
+<property>
+<name>Emitter Event</name>
+<value>ev_hw_mirny13_gameplay_amb_lava_zone</value>
+</property>
+<property>
+<name>Reverb</name>
+<value>
+</value>
+</property>
+<property>
+<name>Reverb Level</name>
+<value>1</value>
+</property>
+<property>
+<name>Volume Deviation</name>
+<value>0</value>
+</property>
+<property>
+<name>Color</name>
+<value>0 0 1 0.5</value>
+</property>
+</config>
+</component>
+</ComponentPool>
+</components>
+</amb_map_95_lost_city_hw23_lava_zone.prefab>
